@@ -12,6 +12,12 @@ No requiere instalación ni servidor:
 
 Las reflexiones iniciales son propuestas basadas en los títulos y datos de las sesiones; pueden modificarse según la experiencia personal.
 
+## Visualizar en GitHub Pages
+
+Consulta la línea del tiempo publicada en GitHub Pages:
+
+[Abrir Línea del tiempo · Congreso NEXT 2026](https://danielgarciapluma.github.io/Practicas-DMI-230187/Linea_Tiempo/)
+
 ## Archivos
 
 ```text

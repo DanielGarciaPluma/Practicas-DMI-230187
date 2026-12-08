@@ -1,0 +1,1 @@
+ C:\\Users\\Jonathan\\Desktop\\practica_06\\Practicas-DMI-230187\\Practica_06\\cinemapedia\\.dart_tool\\flutter_build\\b631a65e207586afc8b0c7b144754a73\\native_assets.json: 

@@ -42,7 +42,7 @@ Cada práctica incluye el código fuente, una breve descripción del objetivo de
 
 | Información de la Materia | Datos del Estudiante |
 |:--|:--|
-| <table><tr><th>Campo</th><th>Detalle</th></tr><tr><td><b>Materia</b></td><td>Desarollo Movil Integral</td></tr><tr><td><b>Carrera</b></td><td>Ingeniería en Desarrollo y Gestión de Software</td></tr><tr><td><b>Docente</b></td><td>M.T.I. Marco A. Ramírez Hernández</td></tr><tr><td><b>Periodo</b></td><td>Septiembre - Diciembre</td></tr></table> | <table><tr><th>Campo</th><th>Detalle</th></tr><tr><td><b>Nombre</b></td><td>Jose Francisco Flores Amador</td></tr><tr><td><b>Matrícula</b></td><td>230417</td></tr><tr><td><b>Grupo</b></td><td>10 A°</td></tr><tr><td><b>Correo</b></td><td>230417@utxicotepec.edu.mx</td></tr></table> |
+| <table><tr><th>Campo</th><th>Detalle</th></tr><tr><td><b>Materia</b></td><td>Desarrollo Móvil Integral</td></tr><tr><td><b>Carrera</b></td><td>Ingeniería en Desarrollo y Gestión de Software</td></tr><tr><td><b>Docente</b></td><td>M.T.I. Marco A. Ramírez Hernández</td></tr><tr><td><b>Periodo</b></td><td>Septiembre - Diciembre</td></tr></table> | <table><tr><th>Campo</th><th>Detalle</th></tr><tr><td><b>Nombre</b></td><td>Carlos Daniel Garcia Pluma</td></tr><tr><td><b>Matrícula</b></td><td>230187</td></tr><tr><td><b>Grupo</b></td><td>10-A</td></tr><tr><td><b>Correo</b></td><td>230187@utxicotepec.edu.mx</td></tr></table> |
 
 
 ## Tabla de Prácticas de la Materia
@@ -50,6 +50,9 @@ Cada práctica incluye el código fuente, una breve descripción del objetivo de
 | No. | Nombre                                  | Descripción                                                                 | Potenciador | Estatus       |
 |:---:|:----------------------------------------|:-----------------------------------------------------------------------------|:-----------:|:-------------:|
 | 01  | Metodologia de Evaluacion de la Materia | Revisión de la forma en que se evaluará la materia durante el cuatrimestre. |     05      | 🟢 Completada |
-| 02  | [Mi Primer Aplicaccion Movil con Flutter ](/Practica02/hello_world_app/README.md) | App contador con botones para sumar, restar y reiniciar, con colores según el valor. |     25      | 🟢 Completada |
-| 03  | [Yes, No, Maybe](/Practica03/yes_no_app/README.md) | Chat Flutter con respuestas automáticas y GIFs mediante la API yesno.wtf. |     30      | 🟢 Completada |
-| 04  | [TokTik](/Practica04/toktik/README.md)| El alumno creara una app de reproduccion de videos vertigales con el uso de providers y tematizacion temporal a halloween y Navidad |     30      | 🟢 Ativa |
+| 02  | [Mi Primer Aplicaccion Movil con Flutter ](https://github.com/DanielGarciaPluma/Practicas-DMI-230187/tree/main/Practica_04/toktik) | App contador con botones para sumar, restar y reiniciar, con colores según el valor. |     25      | 🟢 Completada |
+| 03  | [Yes, No, Maybe](https://github.com/DanielGarciaPluma/Practicas-DMI-230187/blob/main/Practica_03/yes_no_app/README.md) | Chat Flutter con respuestas automáticas y GIFs mediante la API yesno.wtf. |     30      | 🟢 Completada |
+| 04  | [TokTik](https://github.com/DanielGarciaPluma/Practicas-DMI-230187/tree/main/Practica_04/toktik/README.md)| El alumno creara una app de reproduccion de videos vertigales con el uso de providers y tematizacion temporal a halloween y Navidad |     30      | 🟢 Completa |
+| 05 | [Widgets App](./Practica_05/widgets_app/README.md) | Aplicación Flutter con demostraciones de widgets Material 3, navegación con GoRouter y estado reactivo con Riverpod. |     40      | 🟢 Completa  |
+| 06 | [Cinemapedia](./practica_06/cinemapedia/README.md) | Desarrollar una aplicación multiplataforma para consultar películas, búsquedas, detalles y reparto mediante la API de The Movie Database, aplicando arquitectura CLEAN y administración de estado con Riverpod. | 100 | 🟢 Concluida |
+| 07 | [Línea del tiempo · Congreso NEXT 2026](./Linea_Tiempo/README.md) | Página web interactiva para consultar el itinerario, las asistencias registradas y reflexiones personales por sesión del Congreso NEXT 2026. | — | 🟢 Concluida |
